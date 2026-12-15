@@ -69,4 +69,8 @@ section{grid-template-columns:1fr;gap:30px}footer{font-size:9px}.filters{gap:10p
 .piece[data-side=back]{visibility:hidden;opacity:0}
 @media(min-width:761px){section{grid-template-columns:repeat(4,1fr)}}
 video{max-height:65vh}
+.cats{width:100%;aspect-ratio:927/718;position:relative;overflow:hidden}
+.cats img{width:77.454%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(90deg)}
+@media(min-width:761px){section{grid-template-columns:repeat(3,1fr)}}
+
 
