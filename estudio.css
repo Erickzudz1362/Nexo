@@ -66,3 +66,7 @@ section{grid-template-columns:1fr;gap:30px}footer{font-size:9px}.filters{gap:10p
 :fullscreen{overflow-y:auto}
 @media(max-width:420px){header{padding-inline:3%}header>a{font-size:10px}#music{gap:6px}.expand{top:0;right:0}}
 @media(max-width:350px){header b{display:none}}
+.piece[data-side=back]{visibility:hidden;opacity:0}
+@media(min-width:761px){section{grid-template-columns:repeat(4,1fr)}}
+video{max-height:65vh}
+

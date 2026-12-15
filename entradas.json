@@ -17,9 +17,16 @@
     {
       "titulo": "Sabor en movimiento",
       "tipo": "Animación",
-      "intro": "Dos piezas breves exploran qué pasa cuando el movimiento se concentra en la marca o en las palabras que rodean al producto.",
+      "intro": "¿Cómo darle movimiento a una fotografía de producto? En esta pieza de siete segundos, el ritmo lo ponen las letras.",
+      "texto": "En el anuncio cuadrado, la hamburguesa permanece en el centro mientras las letras atraviesan la imagen. Su transparencia deja ver los ingredientes.",
+      "detalle": "El titular queda fijo en la parte superior. Al terminar el recorrido de las letras, la mirada vuelve al contraste entre el queso amarillo y el fondo marrón."
+    },
+    {
+      "titulo": "Burgerhaus & Café",
+      "tipo": "Identidad animada",
+      "intro": "En seis segundos, el sello de Burgerhaus & Café aparece entre decenas de pequeñas hamburguesas.",
       "texto": "En Burgerhaus, el círculo blanco separa el logotipo del patrón de hamburguesas. El cambio de escala y el destello central hacen que el nombre destaque durante unos segundos.",
-      "detalle": "En el anuncio cuadrado, la hamburguesa permanece en el centro mientras las letras atraviesan la imagen. Su transparencia deja ver los ingredientes. Reproducí ambos clips y fijate dónde se detiene tu mirada al final de cada uno."
+      "detalle": "Usé el blanco y negro para que la luz marcara el ritmo. Cuando el destello se apaga, vuelve a leerse la palabra «Café» en la cinta inferior."
     }
   ]
 }
