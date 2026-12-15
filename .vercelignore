@@ -1,0 +1,6 @@
+tmp/
+output/
+*.docx
+*.md
+*.py
+.pages.yml

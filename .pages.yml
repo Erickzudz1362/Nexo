@@ -1,0 +1,17 @@
+media: media
+content:
+  - name: revista
+    label: NEXO Estudio
+    type: file
+    path: entradas.json
+    fields:
+      - name: entradas
+        label: Entradas
+        type: object
+        list: true
+        fields:
+          - {name: titulo, label: Título, type: string}
+          - {name: tipo, label: Disciplina, type: string}
+          - {name: intro, label: Introducción, type: text}
+          - {name: texto, label: Composición, type: text}
+          - {name: detalle, label: Detalle, type: text}
