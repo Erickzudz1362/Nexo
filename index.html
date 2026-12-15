@@ -20,13 +20,31 @@ main.innerHTML=`<div class="hero"><div class="intro"><small>Diseño gráfico y a
 <div id="sobre"><h2>Sobre mí</h2><p>Me interesa cómo cambia la lectura de una imagen según el formato. En Tech Magazine usé el violeta para conectar los titulares con la fotografía. En los anuncios de comida trabajé con el color y el movimiento para llevar la mirada al plato.</p><a href="#galeria">Volver a la galería</a></div>`
 let current=0
 function feature(j){
+const direction=j<current?-1:1
 current=(j+3)%3
 const poster=document.querySelector('.poster')
 poster.href='#'+ids[current]
 poster.innerHTML=art[current]
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ poster.getAnimations().forEach(a=>a.cancel())
+ poster.animate([{translate:direction*54+'px 12px',rotate:direction*10+'deg',opacity:.15},{translate:'0 0',rotate:'0deg',opacity:1}],{duration:410,easing:'cubic-bezier(.2,.85,.35,1)'})
+ document.querySelector('.burst').style.rotate=current*35+'deg'
+}
 document.querySelector('.controls strong').textContent='0'+(current+1)+' / '+list[current].titulo
 }
 feature(0)
+const stage=document.querySelector('.stage')
+let start
+stage.ontouchstart=e=>start=e.touches.length===1?e.touches[0]:null
+stage.ontouchend=e=>{
+ if(!start)return
+ const dx=e.changedTouches[0].clientX-start.clientX
+ if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(e.changedTouches[0].clientY-start.clientY)){
+ e.preventDefault()
+ feature(current-Math.sign(dx))
+ }
+ start=null
+}
 document.querySelectorAll('.controls button').forEach((b,i)=>b.onclick=()=>feature(current+(i?1:-1)))
 const buttons=[...document.querySelectorAll('.filters button')]
 buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('section a').forEach((x,j)=>x.hidden=!!i&&i!==j+1)})
