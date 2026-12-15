@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo educativo de celulares con comparador de características y carrito interactivo.">
+  <title>NEXO — Encuentra tu próximo celular</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Nexo, inicio">NE<span>XO</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#catalogo">Catálogo</a><a href="#guia">Guía</a><a href="#preguntas">Ayuda</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" id="cartButton" aria-controls="cartPanel" aria-expanded="false">Carrito <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Catálogo 2026</p>
+        <h1>Elegí el celular que va con vos.</h1>
+        <p class="hero-text">Modelos reales, características claras y una comparación rápida para decidir mejor.</p>
+        <a class="primary-button" href="#catalogo">Ver celulares <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-visual" aria-label="Representación de un celular moderno">
+        <span class="hero-number">01</span>
+        <div class="phone phone-large"><div class="phone-screen"><span>12:30</span><b>NEXO</b></div></div>
+        <p>Compará.<br>Elegí.<br>Listo.</p>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Beneficios de compra">
+      <article><strong>01</strong><div><h2>Compara fácil</h2><p>Características explicadas en lenguaje claro.</p></div></article>
+      <article><strong>02</strong><div><h2>Compra informada</h2><p>Elige según tus necesidades y presupuesto.</p></div></article>
+      <article><strong>03</strong><div><h2>Atención cercana</h2><p>Orientación antes y después de elegir.</p></div></article>
+    </section>
+
+    <section class="catalog-section" id="catalogo">
+      <div class="section-heading"><div><p class="eyebrow">Celulares</p><h2>Encontrá el indicado</h2></div><p id="resultCount" aria-live="polite">6 equipos</p></div>
+      <div class="catalog-tools">
+        <label class="search-box"><span>Buscar</span><input id="searchInput" type="search" placeholder="Modelo o característica…"></label>
+        <div class="filters" role="group" aria-label="Filtrar por gama">
+          <button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="esencial">Esencial</button><button class="filter" data-filter="equilibrado">Equilibrado</button><button class="filter" data-filter="premium">Premium</button>
+        </div>
+        <label class="sort-box">Ordenar <select id="sortSelect"><option value="featured">Destacados</option><option value="low">Menor precio</option><option value="high">Mayor precio</option></select></label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No encontramos equipos con esos criterios. Prueba otra búsqueda.</p>
+    </section>
+
+    <section class="guide" id="guia">
+      <div class="guide-title"><span>02</span><p class="eyebrow">Compra con criterio</p><h2>¿Qué debes mirar antes de elegir?</h2></div>
+      <div class="guide-grid">
+        <article><span>01</span><h3>Batería</h3><p>Una capacidad de 5.000 mAh suele cubrir una jornada de uso. La autonomía real cambia según la pantalla y las aplicaciones.</p></article>
+        <article><span>02</span><h3>Cámara</h3><p>Más megapíxeles no siempre significan mejores fotos. Revisa la estabilización, la apertura y el procesamiento.</p></article>
+        <article><span>03</span><h3>Memoria</h3><p>Para aplicaciones y fotos, 128 GB es un punto de partida cómodo. La RAM influye en la multitarea.</p></article>
+        <article><span>04</span><h3>Pantalla</h3><p>Una tasa de 120 Hz ofrece desplazamientos más fluidos. OLED mejora el contraste y los tonos oscuros.</p></article>
+      </div>
+    </section>
+
+    <section class="compare" id="comparador">
+      <div><p class="eyebrow">Comparador rápido</p><h2 id="compareTitle">Selecciona un equipo</h2><p id="compareDescription">Usa “Ver detalles” en cualquier celular para revisar sus puntos clave aquí.</p></div>
+      <dl class="compare-stats"><div><dt>Pantalla</dt><dd id="statScreen">—</dd></div><div><dt>Batería</dt><dd id="statBattery">—</dd></div><div><dt>Almacenamiento</dt><dd id="statStorage">—</dd></div><div><dt>Precio</dt><dd id="statPrice">—</dd></div></dl>
+    </section>
+
+    <section class="faq" id="preguntas">
+      <div><p class="eyebrow">Preguntas frecuentes</p><h2>Respuestas directas</h2></div>
+      <div class="accordion">
+        <details><summary>¿Cómo elijo la gama adecuada?</summary><p>La gama esencial cubre comunicación y redes; la equilibrada añade mejor cámara y rendimiento; la premium prioriza potencia, pantalla y fotografía.</p></details>
+        <details><summary>¿Qué incluye la compra?</summary><p>Cada ficha indica el contenido de la caja. Antes de pagar, confirma accesorios, garantía y disponibilidad con el vendedor.</p></details>
+        <details><summary>¿Los precios son definitivos?</summary><p>Los precios son referenciales y pueden variar según disponibilidad, configuración y punto de venta.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#inicio">NE<span>XO</span></a><p>Celulares y tecnología · 2026</p><a href="#inicio">Volver arriba ↑</a></footer>
+
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true" aria-label="Carrito de compra">
+    <div class="cart-header"><h2>Tu carrito</h2><button class="icon-button" id="closeCart" aria-label="Cerrar carrito">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer"><div><span>Total referencial</span><strong id="cartTotal">Bs 0</strong></div><button class="primary-button" id="checkoutButton">Solicitar información</button><small>Precios sujetos a disponibilidad.</small></div>
+  </aside>
+  <div class="overlay" id="overlay" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
